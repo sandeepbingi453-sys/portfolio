@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sandeep Bingi | Software Engineer</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* Reset & Font */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#0f172a; /* dark-blue base */
+    color:#f0f9ff;
+    line-height:1.6;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 5%;
+    background:#1e293b;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    position:sticky;
+    top:0;
+    z-index:100;
+    border-radius:0 0 15px 15px;
+}
+
+nav h2{
+    color:#facc15;
+    font-size:24px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:#f0f9ff;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#facc15;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    padding:80px 5%;
+    background:linear-gradient(135deg,#6366f1,#10b981);
+    color:white;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    margin:30px 5%;
+}
+
+.hero-text{
+    flex:1;
+    min-width:280px;
+    text-align:left;
+}
+
+.hero-text h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero-text h1 span{
+    color:#facc15;
+}
+
+.hero-text p{
+    font-size:18px;
+    color:#e0f2fe;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:#facc15;
+    color:#1e293b;
+    font-weight:600;
+    border-radius:8px;
+    transition:0.3s;
+    text-decoration:none;
+}
+
+.btn:hover{
+    background:#fde047;
+}
+
+/* HERO IMAGE */
+.hero-img{
+    flex:1;
+    text-align:center;
+    min-width:250px;
+}
+
+.hero-img img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    border:4px solid #facc15;
+}
+
+/* SECTIONS */
+section{
+    padding:60px 5%;
+    border-radius:15px;
+    margin:30px 5%;
+}
+
+h2{
+    font-size:32px;
+    color:#facc15;
+    text-align:center;
+    margin-bottom:40px;
+}
+
+/* CARDS */
+.card{
+    background:linear-gradient(135deg,#4f46e5,#3b82f6);
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    text-align:left;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+/* SKILLS */
+.skills-list{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+.skills-list span{
+    background:#10b981;
+    color:#f0f9ff;
+    padding:10px 20px;
+    border-radius:8px;
+    font-weight:500;
+    font-size:14px;
+}
+
+/* PROJECTS */
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:#1e293b;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    transition:0.4s;
+    text-align:left;
+    padding-bottom:20px;
+}
+
+.project-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.project-card:hover img{
+    transform:scale(1.05);
+}
+
+.project-content{
+    padding:20px;
+}
+
+.project-content h3{
+    margin-bottom:10px;
+}
+
+.project-content p{
+    font-size:14px;
+    color:#cbd5e1;
+    margin-bottom:15px;
+}
+
+.project-buttons{
+    display:flex;
+    gap:10px;
+}
+
+.demo-btn{
+    background:#00ffff;
+    color:black;
+    flex:1;
+    text-align:center;
+    padding:8px 0;
+    border-radius:6px;
+    text-decoration:none;
+    font-size:13px;
+}
+
+.demo-btn:hover{
+    background:white;
+}
+
+.code-btn{
+    background:transparent;
+    border:1px solid #00ffff;
+    color:#00ffff;
+    flex:1;
+    text-align:center;
+    padding:8px 0;
+    border-radius:6px;
+    text-decoration:none;
+    font-size:13px;
+}
+
+.code-btn:hover{
+    background:#00ffff;
+    color:black;
+}
+
+/* FOOTER */
+footer{
+    background:#1e293b;
+    color:#f0f9ff;
+    text-align:center;
+    padding:25px 0;
+    margin-top:40px;
+    border-top:2px solid #facc15;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+    .hero-text{
+        text-align:center;
+    }
+    .hero-text h1{
+        font-size:36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Sandeep Bingi</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hi, I'm <span>Sandeep Bingi</span></h1>
+        <p>I am a passionate software engineer with strengths in problem-solving, clean code practices, and system design. I build web and mobile applications using modern technologies.</p>
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+    <div class="hero-img">
+        <img src="portfolioimage2.jpg" alt="Sandeep Bingi">
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>I am pursuing a Diploma in Computer Engineering at SV Government Polytechnic, Tirupati. I specialize in clean coding, problem-solving, and creating efficient software solutions. My goal is to contribute to impactful software projects and grow as a professional software engineer.</p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills & Technologies</h2>
+    <div class="skills-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>PHP</span>
+        <span>Python</span>
+        <span>Java</span>
+        <span>C</span>
+        <span>MongoDB</span>
+        <span>SQL</span>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+        <div class="project-card">
+            <img src="imgs/image-6.png" alt="Helping Hands">
+            <div class="project-content">
+                <h3>ServiZo</h3>
+                <p>A web app to reduce food waste by connecting donors and receivers.</p>
+                <div class="project-buttons">
+                    <a href="#" class="demo-btn">Live Demo</a>
+                    <a href="#" class="code-btn">Source Code</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-card">
+            <img src="image.png" alt="Portfolio Website">
+            <div class="project-content">
+                <h3>Portfolio Website</h3>
+                <p>Responsive personal portfolio built using HTML, CSS & JS.</p>
+                <div class="project-buttons">
+                    <a href="" class="demo-btn" target="_blank">Live Demo</a>
+                    <a href="portfolio.html" class="code-btn" target="_blank">Source Code</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2>Education</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Diploma in Computer Engineering</h3>
+            <p><strong>Institution:</strong> SV Government Polytechnic, Tirupati</p>
+            <p><strong>Year:</strong> 2023 – 2026</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p><strong>Email:</strong> <a href="mailto:sandeepbingi456@gmail.com">sandeepbingi456@gmail.com</a></p>
+        <p><strong>Phone:</strong> +91 6302334077</p>
+        <a href="mailto:sandeepbingi456@gmail.com" class="btn">Send Email</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Sandeep Bingi | Software Engineer Portfolio
+</footer>
+
+</body>
+</html>
